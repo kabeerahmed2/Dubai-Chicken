@@ -12,7 +12,7 @@ const chickenProducts = [
     bestFor: "Chicken Handi, Karahi, Tikka Boti, Shawarma, Nuggets, Chinese Cuisine",
     icon: "fa-drumstick-bite",
     badge: "0% Fat & Bone",
-    image: "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=700&q=80"
+    image: "assets/cuts/boneless.jpg"
   },
   {
     id: "drumstick",
@@ -24,7 +24,7 @@ const chickenProducts = [
     bestFor: "Crispy Broast, Fried Chicken, Tandoori Roast, Biryani Pieces",
     icon: "fa-bone",
     badge: "Evenly Graded",
-    image: "https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=700&q=80"
+    image: "assets/cuts/leg_meat.jpg"
   },
   {
     id: "wings",
@@ -36,7 +36,7 @@ const chickenProducts = [
     bestFor: "Buffalo Wings, Honey Mustard Wings, BBQ Hot Wings, Party Platters",
     icon: "fa-feather-alt",
     badge: "Crispy Fry Ready",
-    image: "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=700&q=80"
+    image: "assets/cuts/soup_bones.jpg"
   },
   {
     id: "chest",
@@ -48,7 +48,7 @@ const chickenProducts = [
     bestFor: "Grilled Steaks, Zinger Burgers, Diet Meal Preps, Schnitzels",
     icon: "fa-shield-halved",
     badge: "High Protein",
-    image: "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=700&q=80"
+    image: "assets/cuts/chest.jpg"
   },
   {
     id: "liver",
@@ -60,7 +60,7 @@ const chickenProducts = [
     bestFor: "Tawa Fry Kaleji, Gurda Kaleji Masala, Spicy Dry Roast",
     icon: "fa-heart-pulse",
     badge: "Zero Bile Guarantee",
-    image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80"
+    image: "assets/cuts/liver.jpg"
   },
   {
     id: "gizzard",
@@ -72,7 +72,7 @@ const chickenProducts = [
     bestFor: "Pota Kaleji Mix Gravy, Dhaba Style Masala Pota, Charcoal Skewers",
     icon: "fa-gem",
     badge: "100% Peeled & Clean",
-    image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80"
+    image: "assets/cuts/liver.jpg"
   },
   {
     id: "leg_meat",
@@ -84,7 +84,7 @@ const chickenProducts = [
     bestFor: "Chicken Tikka Leg, Biryani, Mandi, Karahi, Charcoal BBQ",
     icon: "fa-fire-burner",
     badge: "Juicy & Tender",
-    image: "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=700&q=80"
+    image: "assets/cuts/leg_meat.jpg"
   },
   {
     id: "whole_chicken",
@@ -96,7 +96,7 @@ const chickenProducts = [
     bestFor: "Home Cooking, Dawat Karahi, Chicken Biryani, Roast Chicken",
     icon: "fa-utensils",
     badge: "Custom 12-16 Cuts",
-    image: "https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=700&q=80"
+    image: "assets/cuts/boneless.jpg"
   },
   {
     id: "qeema",
@@ -108,7 +108,7 @@ const chickenProducts = [
     bestFor: "Seekh Kebabs, Chicken Samosas, Koftay, Burgers, Qeema Karahi",
     icon: "fa-mortar-pestle",
     badge: "Zero Water / Pure Cut",
-    image: "https://images.unsplash.com/photo-1628268909376-e8c44bb3065f?auto=format&fit=crop&w=700&q=80"
+    image: "assets/cuts/qeema.jpg"
   },
   {
     id: "soup_bones",
@@ -120,7 +120,7 @@ const chickenProducts = [
     bestFor: "Winter Yakhni, Chicken Corn Soup, Broth Base for Pulao & Gravies",
     icon: "fa-bowl-rice",
     badge: "Rich Collagen",
-    image: "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"
+    image: "assets/cuts/soup_bones.jpg"
   }
 ];
 
@@ -170,7 +170,7 @@ function renderProductCards(filterCategory = 'all') {
               src="${product.image}" 
               alt="${product.name}" 
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              onerror="this.src='https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&w=700&q=80'"
+              onerror="this.src='assets/cuts/boneless.jpg'"
             />
             <div class="absolute inset-0 bg-gradient-to-t from-[#0e1017] via-transparent to-black/30"></div>
             
