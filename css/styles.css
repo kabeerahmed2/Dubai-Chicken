@@ -24,7 +24,9 @@ h1, h2, h3, h4, .font-heading {
 
 .font-urdu {
   font-family: 'Noto Nastaliq Urdu', serif;
-  line-height: 2.1;
+  line-height: 2.3;
+  padding-top: 0.15em;
+  padding-bottom: 0.25em;
 }
 
 /* Custom Scrollbar */

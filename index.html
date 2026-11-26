@@ -42,7 +42,7 @@
 
   <!-- TOP ANNOUNCEMENT & CONTACT BAR -->
   <header class="bg-gradient-to-r from-[#7a0000] via-[#b90429] to-[#7a0000] text-white text-xs py-2 px-4 border-b border-red-500/30 sticky top-0 z-50 shadow-md">
-    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+    <div class="max-w-[1440px] mx-auto flex flex-wrap items-center justify-between gap-2">
       <!-- Tagline & Urgency -->
       <div class="flex items-center gap-2">
         <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-extrabold bg-amber-400 text-black uppercase tracking-wider animate-pulse">
@@ -74,24 +74,24 @@
 
   <!-- MAIN NAVIGATION -->
   <nav class="glass-dark sticky top-[33px] z-40 border-b border-white/10 transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="flex items-center justify-between gap-4 h-20">
         
         <!-- Brand Logo & Identity -->
-        <a href="#" class="flex items-center gap-3.5 group">
-          <div class="relative w-14 h-14 rounded-2xl overflow-hidden border-2 border-amber-400 shadow-lg shadow-red-950/60 transition-transform group-hover:scale-105 bg-red-900">
+        <a href="#" class="flex items-center gap-3 group shrink-0">
+          <div class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-2xl overflow-hidden border-2 border-amber-400 shadow-lg shadow-red-950/60 transition-transform group-hover:scale-105 bg-red-900 shrink-0">
             <img src="assets/logo.jpg" alt="Dubai Chicken Logo" class="w-full h-full object-cover">
           </div>
-          <div>
+          <div class="min-w-0">
             <div class="flex items-center gap-2">
-              <span class="text-2xl font-black tracking-tight text-white group-hover:text-amber-400 transition-colors">
+              <span class="text-xl sm:text-2xl font-black tracking-tight text-white group-hover:text-amber-400 transition-colors whitespace-nowrap">
                 DUBAI <span class="text-red-500">CHICKEN</span>
               </span>
-              <span class="hidden md:inline-block px-2 py-0.5 text-[10px] uppercase font-bold tracking-wider rounded bg-red-950 text-red-300 border border-red-700/60">
+              <span class="hidden 2xl:inline-block px-2 py-0.5 text-[10px] uppercase font-bold tracking-wider rounded bg-red-950 text-red-300 border border-red-700/60 whitespace-nowrap">
                 Wholesale Dealer
               </span>
             </div>
-            <div class="font-urdu text-amber-300 text-sm font-semibold tracking-wide flex items-center gap-1">
+            <div class="font-urdu text-amber-300 text-xs sm:text-sm font-semibold tracking-wide flex items-center gap-1.5 whitespace-nowrap leading-normal">
               <span>معیار بھی، پورا تول بھی</span>
               <i class="fa-solid fa-award text-xs text-amber-400"></i>
             </div>
@@ -99,44 +99,44 @@
         </a>
 
         <!-- Desktop Navigation Links -->
-        <div class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-300">
-          <a href="#about" class="hover:text-amber-400 transition-colors">About Us</a>
-          <a href="#products" class="hover:text-amber-400 transition-colors">Meat Cuts Catalog</a>
-          <a href="#wholesaleCalculator" class="hover:text-amber-400 transition-colors flex items-center gap-1">
+        <div class="hidden xl:flex items-center gap-6 text-[13px] font-semibold text-slate-300">
+          <a href="#about" class="hover:text-amber-400 transition-colors whitespace-nowrap">About Us</a>
+          <a href="#products" class="hover:text-amber-400 transition-colors whitespace-nowrap">Meat Cuts</a>
+          <a href="#wholesaleCalculator" class="hover:text-amber-400 transition-colors flex items-center gap-1.5 whitespace-nowrap">
             <span class="text-amber-400"><i class="fa-solid fa-basket-shopping"></i></span> Order Builder
           </a>
-          <a href="#guarantees" class="hover:text-amber-400 transition-colors">Why Dubai Chicken</a>
-          <a href="#delivery" class="hover:text-amber-400 transition-colors flex items-center gap-1">
+          <a href="#guarantees" class="hover:text-amber-400 transition-colors whitespace-nowrap">Why Dubai Chicken</a>
+          <a href="#delivery" class="hover:text-amber-400 transition-colors flex items-center gap-1.5 whitespace-nowrap">
             <span class="text-red-400 animate-pulse"><i class="fa-solid fa-truck-fast"></i></span> Delivery Service
           </a>
-          <a href="#contact" class="hover:text-amber-400 transition-colors">Shop Location</a>
+          <a href="#contact" class="hover:text-amber-400 transition-colors whitespace-nowrap">Shop Location</a>
         </div>
 
         <!-- Desktop Action Buttons -->
-        <div class="hidden sm:flex items-center gap-3">
+        <div class="hidden sm:flex items-center gap-2.5 shrink-0">
           <a 
-            href="https://wa.me/923126098241?text=Hello%20Dubai%20Chicken!%20I%20want%20to%20inquire%20about%20today's%20fresh%20wholesale%20chicken%20rates." 
+            href="https://wa.me/923126098241?text=Hello%20Dubai%20Chicken!%20I%20want%20to%20inquire%20about%20today's%20fresh%20wholesale%20chicken%20availability." 
             target="_blank" 
-            class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-emerald-700/30 flex items-center gap-2 transition-all transform hover:-translate-y-0.5"
+            class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-emerald-700/30 flex items-center gap-2 transition-all transform hover:-translate-y-0.5 whitespace-nowrap"
           >
-            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <i class="fa-brands fa-whatsapp text-base"></i>
             <span>WhatsApp Order</span>
           </a>
           <a 
             href="tel:03126098241" 
-            class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-red-700/40 flex items-center gap-2 transition-all transform hover:-translate-y-0.5"
+            class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-red-700/40 flex items-center gap-2 transition-all transform hover:-translate-y-0.5 whitespace-nowrap"
           >
             <i class="fa-solid fa-phone"></i>
             <span>Call Now</span>
           </a>
         </div>
 
-        <!-- Mobile Menu Toggle Button -->
-        <div class="lg:hidden flex items-center gap-2">
+        <!-- Mobile / Tablet Menu Toggle Button -->
+        <div class="xl:hidden flex items-center gap-2 shrink-0">
           <a 
             href="https://wa.me/923126098241" 
             target="_blank" 
-            class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-lg shadow-md"
+            class="sm:hidden w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-lg shadow-md"
             title="Chat on WhatsApp"
           >
             <i class="fa-brands fa-whatsapp"></i>
@@ -153,8 +153,8 @@
       </div>
     </div>
 
-    <!-- Mobile Dropdown Menu -->
-    <div id="mobileMenuDropdown" class="hidden lg:hidden bg-[#11141e] border-b border-white/10 px-4 py-5 space-y-3">
+    <!-- Mobile / Tablet Dropdown Menu -->
+    <div id="mobileMenuDropdown" class="hidden xl:hidden bg-[#11141e] border-b border-white/10 px-4 py-5 space-y-3">
       <a href="#about" class="block py-2 text-sm font-semibold text-slate-200 hover:text-amber-400">About Dubai Chicken</a>
       <a href="#products" class="block py-2 text-sm font-semibold text-slate-200 hover:text-amber-400">Meat Cuts Catalog</a>
       <a href="#wholesaleCalculator" class="block py-2 text-sm font-semibold text-amber-400">Wholesale Order Builder</a>
@@ -178,7 +178,7 @@
     <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[400px] bg-red-600/15 rounded-full blur-[130px] pointer-events-none"></div>
     <div class="absolute top-1/3 -right-20 w-[400px] h-[400px] bg-amber-500/10 rounded-full blur-[110px] pointer-events-none"></div>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         
         <!-- Left Hero Content -->
@@ -201,17 +201,17 @@
           </h1>
 
           <!-- Urdu Brand Banner -->
-          <div class="inline-block p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#990000]/90 via-[#c70024]/90 to-[#990000]/90 border border-amber-400/50 shadow-xl glow-red">
-            <div class="font-urdu text-amber-300 text-3xl sm:text-4xl font-extrabold drop-shadow-md text-center">
+          <div class="inline-block w-full sm:w-auto px-6 py-5 rounded-2xl bg-gradient-to-r from-[#990000]/90 via-[#c70024]/90 to-[#990000]/90 border border-amber-400/50 shadow-xl glow-red">
+            <div class="font-urdu text-amber-300 text-2xl sm:text-4xl font-extrabold drop-shadow-md text-center mb-3">
               معیار بھی، پورا تول بھی!
             </div>
-            <p class="text-red-100 text-xs sm:text-sm font-medium mt-1 text-center">
+            <p class="text-red-100 text-xs sm:text-sm font-medium pt-1 border-t border-red-400/30 text-center">
               100% Guaranteed Honest Weight • Zero Water Injected • Hand-Slaughtered Zabiha Halal
             </p>
           </div>
 
           <!-- Descriptive Subtitle -->
-          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
             Supplying Karachi's top restaurants, biryani centers, catering services, BBQ masters, and households with pure, hygienic, farm-fresh chicken meat. Premium <strong>Boneless</strong>, juicy <strong>Drumsticks</strong>, crispy <strong>Wings</strong>, lean <strong>Chest Fillets</strong>, <strong>Kaleji (Liver)</strong>, <strong>Pota (Gizzard)</strong>, and customized culinary cuts.
           </p>
 
@@ -338,7 +338,7 @@
 
   <!-- KEY STATS COUNTER BAR -->
   <section class="py-8 bg-[#10131d] border-y border-white/5">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
         <div class="p-4 rounded-xl bg-slate-900/50 border border-slate-800/60">
           <div class="text-3xl lg:text-4xl font-black text-amber-400 mb-1">5,000+ <span class="text-lg">KG</span></div>
@@ -362,7 +362,7 @@
 
   <!-- PRODUCTS CATALOG & CUTS SHOWCASE -->
   <section id="products" class="py-20 bg-[#0d0f14] relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
       
       <!-- Section Header -->
       <div class="text-center max-w-3xl mx-auto mb-12">
@@ -428,7 +428,7 @@
 
   <!-- INTERACTIVE WHOLESALE ORDER BUILDER -->
   <section id="wholesaleCalculator" class="py-20 bg-gradient-to-b from-[#0d0f14] via-[#131622] to-[#0d0f14] relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
       
       <div class="text-center max-w-3xl mx-auto mb-12">
         <span class="text-xs font-extrabold uppercase tracking-widest text-red-500 bg-red-500/10 px-3 py-1 rounded-full border border-red-500/30">
@@ -614,7 +614,7 @@
 
   <!-- WHY DUBAI CHICKEN? (OUR 5 GOLDEN PROMISES) -->
   <section id="guarantees" class="py-20 bg-[#0d0f14] relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
       
       <div class="text-center max-w-3xl mx-auto mb-16">
         <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400 bg-amber-400/10 px-3 py-1 rounded-full border border-amber-400/30">
@@ -709,7 +709,7 @@
 
   <!-- COMMERCIAL WHOLESALE PARTNERSHIP (HOTELS, BIRYANI, BBQ, CATERERS) -->
   <section id="about" class="py-20 bg-gradient-to-r from-[#170505] via-[#240a0c] to-[#170505] border-y border-red-900/40 relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
       
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         <div class="lg:col-span-6 space-y-6">
@@ -828,7 +828,7 @@
     <!-- Background Accents -->
     <div class="absolute -right-32 top-10 w-96 h-96 bg-red-700/10 rounded-full blur-[120px] pointer-events-none"></div>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 relative z-10">
       
       <!-- Section Header with Delivery Service Icon -->
       <div class="text-center max-w-3xl mx-auto mb-14">
@@ -949,7 +949,7 @@
 
   <!-- STORE LOCATION & CONTACT HUB -->
   <section id="contact" class="py-20 bg-gradient-to-b from-[#0d0f14] via-[#121522] to-[#0d0f14] relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
       
       <div class="text-center max-w-3xl mx-auto mb-14">
         <span class="text-xs font-extrabold uppercase tracking-widest text-red-500 bg-red-500/10 px-3 py-1 rounded-full border border-red-500/30">
@@ -1268,7 +1268,7 @@
 
   <!-- FOOTER -->
   <footer class="bg-[#090b10] border-t border-white/10 pt-16 pb-12 text-slate-400 text-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
       
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800/80">
         
